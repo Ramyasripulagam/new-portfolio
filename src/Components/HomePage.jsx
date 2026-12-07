@@ -80,7 +80,6 @@ function HomePage() {
             setFormData({
                 name: "",
                 email: "",
-                subject: "",
                 message: ""
             });
 
