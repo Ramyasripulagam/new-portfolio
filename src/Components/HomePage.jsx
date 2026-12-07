@@ -40,6 +40,7 @@ function HomePage() {
 
     const [submitting, setSubmitting] = useState(false);
 
+
     const scriptURL = "https://script.google.com/macros/s/AKfycbxru0L8F3CEUP3OegLtDyvmaqKbC0bs1U8fHj7sBdGVAPchI5cz7JiMGNu8trW6bLU_/exec";
 
     function flipCard(index) {
