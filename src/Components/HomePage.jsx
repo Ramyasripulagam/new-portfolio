@@ -35,7 +35,6 @@ function HomePage() {
     const [formData, setFormData] = useState({
         name: "",
         email: "",
-        subject: "",
         message: ""
     });
 
